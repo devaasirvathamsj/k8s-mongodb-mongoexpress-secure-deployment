@@ -6,12 +6,12 @@ It covers:
 - Deploying MongoDB with persistent storage
 - Exposing Mongo Express for external access
 - Managing credentials securely using Kubernetes Secrets
-- Service types (NodePort for Minikube, LoadBalancer for AWS)
+- Service types (NodePort for Minikube)
 
 ---
 
 # Tech Stack
-- Kubernetes (Minikube / AWS EKS)  
+- Kubernetes (Minikube)  
 - MongoDB (Database)  
 - Mongo Express (Web GUI)  
 - Secrets (for secure credentials)  
